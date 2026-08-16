@@ -44,7 +44,7 @@ Full Stack Web Developer | React.js, Next.js, Node.js & Modern Web Technologies
 👉 [Visit Portfolio](https://portfolio-website-gamma-swart-78.vercel.app/)
 
 📄 Resume  
-👉 [View Resume](https://drive.google.com/file/d/1qkdnepMR8zJmHRbIN2BiO0c75DXAQEpV/view?usp=sharing)
+👉 [View Resume](https://drive.google.com/file/d/1abXB2lwCIpcxiVVAb-etvmWC1z0SR3rn/view?usp=sharing)
 
 ---
 
