@@ -224,8 +224,6 @@ Interactive frontend builds focusing on modern layouts and scroll animations:
 
 ### 📊 GitHub Stats
 
-### 📊 GitHub Stats
-
 <p align="center">
   <img src="https://github-stats-alpha.vercel.app/api?username=Pulkit7668&cc=1a1b27&tc=70a5fd&ic=bf91f3&bc=38bdae" height="165" alt="GitHub Stats" />
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Pulkit7668&theme=tokyonight&hide_border=true" height="165" alt="GitHub Streak" />
