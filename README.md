@@ -230,10 +230,10 @@ Interactive frontend builds focusing on modern layouts and scroll animations:
   <img src="https://github-stats-alpha.vercel.app/api?username=Pulkit7668&cc=1a1b27&tc=70a5fd&ic=bf91f3&bc=38bdae" height="165" alt="GitHub Stats" />
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Pulkit7668&theme=tokyonight&hide_border=true" height="165" alt="GitHub Streak" />
 </p>
-<p align="center">
+<!-- <p align="center">
   <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=Pulkit7668&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Stats" />
   <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Pulkit7668&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Languages" />
-</p>
+</p> -->
 
 <p align="center">
   <b>⭐ Thanks for visiting my profile! Feel free to check out my repositories or connect on LinkedIn. ⭐</b>
