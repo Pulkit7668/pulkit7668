@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Pulkit Gautam</h1>
+<!-- <h1 align="center">Hi 👋, I'm Pulkit Gautam</h1>
 
 <h3 align="center">
 Full Stack Web Developer | React.js, Next.js, Node.js & Modern Web Technologies
@@ -147,4 +147,90 @@ Responsive sneaker website with modern UI & product gallery
 
 
 
+ -->
 
+
+ <h1 align="center">Hi 👋, I'm Pulkit Gautam</h1>
+
+<h3 align="center">MERN Stack Developer | React.js · Node.js · Express · MongoDB</h3>
+
+<p align="center">
+  B.Tech IT (2025) · 6-month React frontend internship · Building full-stack apps with AI APIs
+</p>
+
+---
+
+## 🚀 About Me
+
+- 💻 MERN stack developer looking for **frontend / full-stack roles**
+- 🤖 Built **InterviewAI**, a full-stack app using the Google Gemini API
+- 🌱 Currently practising **DSA** and improving my backend skills
+- 📍 Open to relocate: Noida · Delhi NCR · Bengaluru
+- 📫 Reach me: **pulkitpandit12345@gmail.com**
+
+---
+
+## 🌐 Connect
+
+<p align="left">
+<a href="https://www.linkedin.com/in/pulkit-gautam-ab81a8267/" target="blank">
+<img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="linkedin" height="30" width="40" />
+</a>
+<a href="https://portfolio-website-gamma-swart-78.vercel.app/" target="blank">🌍 Portfolio</a>
+&nbsp;|&nbsp;
+<a href="RESUME_LINK_HERE" target="blank">📄 Resume</a>
+</p>
+
+---
+
+## 💻 Tech Stack
+
+**Frontend**
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=html,css,js,react,redux,tailwind,sass,vite,mui" />
+</p>
+
+**Backend and Database**
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb" />
+</p>
+
+**Tools**
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=git,github,postman,vscode,vercel" />
+</p>
+
+---
+
+## 🚀 Featured Projects
+
+### 🤖 [InterviewAI](https://github.com/Pulkit7668/InterviewAI)
+AI interview preparation app. Upload a PDF resume and a job description to get a match score, technical and behavioral questions, skill gaps and a day-wise roadmap. Can also generate a tailored resume PDF.
+`React` `Node.js` `Express` `MongoDB` `Gemini API` `JWT`
+
+### 💼 [Job Portal](https://github.com/Pulkit7668/JobPortal)
+Candidate-side job portal UI built during my internship at Techizons: auth flows (email and OTP login, password reset), job search pages, profile and notifications. Uses static mock data for listings.
+`React` `Redux Toolkit` `Tailwind CSS` `Material UI` `Firebase`
+
+### 🌍 [TechVision](https://github.com/Pulkit7668/Agency-website-Frontend-)
+Responsive agency landing page, initial layout generated with v0 and then customised.
+`Next.js` `TypeScript` `Tailwind CSS`
+
+### 🎨 UI practice projects
+Sneakers e-commerce page, Sundown Studio clone (GSAP + ScrollTrigger) and Sidcup Family Golf clone.
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=pulkit7668&show_icons=true&theme=tokyonight" alt="stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=pulkit7668&layout=compact&theme=tokyonight" alt="languages" />
+</p>
+
+---
+
+<h3 align="center">⭐ Thanks for visiting my profile ⭐</h3>
